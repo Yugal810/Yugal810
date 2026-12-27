@@ -7,7 +7,7 @@
   &nbsp;
   <img src="https://img.shields.io/badge/Open%20to%20Internships-1FA187?style=for-the-badge&logo=rocket&logoColor=white" alt="Open to Internships" />
 </p>
-## Hey, I'm Yugal 👋
+Hey, I'm Yugal Sonparate
 
 I'm a B.Tech student from Nagpur interested in **Backend Engineering, System Design and Artificial Intelligence**.
 
@@ -27,24 +27,24 @@ I enjoy working at the intersection of backend engineering and AI, turning compl
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎥 <a href="https://github.com/Yugal810/videorag">Video RAG</a></h3>
+      <h3> <a href="https://github.com/Yugal810/videorag">Video RAG</a></h3>
       <p>Type "woman in a red jacket" and jump to the moment she appears in your CCTV footage. A team project that runs on an ordinary laptop, so footage stays private.</p>
       <p><code>Java</code> <code>Spring Boot</code> <code>Python</code> <code>FastAPI</code> <code>CLIP</code> <code>YOLOX</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>☁️ <a href="https://github.com/Yugal810/CloudNest">CloudNest</a></h3>
+      <h3> <a href="https://github.com/Yugal810/CloudNest">CloudNest</a></h3>
       <p>A cloud drive that cuts files into 1 MB chunks, spreads them across storage nodes on S3 and rebuilds them on download. Has private accounts and share links that expire.</p>
       <p><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>AWS S3</code> <code>JWT</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎙️ <a href="https://github.com/Yugal810/Think">Think</a></h3>
+      <h3> <a href="https://github.com/Yugal810/Think">Think</a></h3>
       <p>Hold a key and talk to your Windows PC in English or Hinglish. It reads the screen, works one step at a time and asks before it acts.</p>
       <p><code>Python</code> <code>PySide6</code> <code>Whisper</code> <code>LLM APIs</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛰️ <a href="https://github.com/Yugal810/Stowage-Management-System">Space Station Stowage</a></h3>
+      <h3> <a href="https://github.com/Yugal810/Stowage-Management-System">Space Station Stowage</a></h3>
       <p>Decides where cargo should go on a space station, how to get it back out, and what to send home as waste.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>SQLAlchemy</code> <code>NumPy</code></p>
     </td>
