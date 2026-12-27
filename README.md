@@ -1,11 +1,12 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:14506B,100:1FA187&height=180&section=header&text=Yugal%20Sonparate&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineering%20%7C%20Generative%20AI%20%7C%20Intelligent%20Systems&descSize=17&descAlignY=60" alt="Yugal Sonparate: Backend Engineering, Generative AI and Intelligent Systems" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yugal-sonparate"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/yugal_081/"><img src="https://img.shields.io/badge/LeetCode-250%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode, 250+ solved" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Backend%20%2F%20AI%20roles-1FA187?style=for-the-badge" alt="Open to backend and AI roles" />
+  <a href="https://www.linkedin.com/in/yugal-sonparate"><img src="https://img.shields.io/badge/LinkedIn-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://leetcode.com/u/yugal_081/"><img src="https://img.shields.io/badge/LeetCode%20%7C%20250+-14506B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Open%20to%20Internships-1FA187?style=for-the-badge&logo=rocket&logoColor=white" alt="Open to Internships" />
 </p>
-
 ## Hey, I'm Yugal 👋
 
 I'm a B.Tech student from Nagpur interested in **Backend Engineering, System Design and Artificial Intelligence**.
