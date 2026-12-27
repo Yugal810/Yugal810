@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:14506B,100:1FA187&height=180&section=header&text=Yugal%20Sonparate&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Backend%20services%20and%20AI%20that%20does%20something%20useful&descSize=17&descAlignY=60" alt="Yugal Sonparate: backend services and AI that does something useful" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:14506B,100:1FA187&height=180&section=header&text=Yugal%20Sonparate&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineering%20%7C%20Generative%20AI%20%7C%20Intelligent%20Systems&descSize=17&descAlignY=60" alt="Yugal Sonparate: Backend Engineering, Generative AI and Intelligent Systems" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yugal-sonparate"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
@@ -6,12 +6,20 @@
   <img src="https://img.shields.io/badge/Open%20to-Backend%20%2F%20AI%20roles-1FA187?style=for-the-badge" alt="Open to backend and AI roles" />
 </p>
 
-Hi, I'm Yugal, a B.Tech student from Nagpur. I like problems where a backend has to deal with something messy: hours of video, files too big to send in one go, or a sales call that needs an answer right now.
+## Hey, I'm Yugal 👋
 
-- 🔧 **Working on:** a CRM, a WhatsApp sales bot and a live sales-call tool as a Backend Developer Intern at **MechHelp**, TBI RCOEM
-- 🎥 **Building:** a search engine for CCTV footage, with a Spring Boot API and a Python AI service
-- 📚 **Learning:** LangChain, LlamaIndex, vector databases and microservices
-- 🎓 **Studying:** Electronics and Computer Science at Ramdeobaba University, class of 2028
+I'm a B.Tech student from Nagpur interested in **Backend Engineering, System Design and Artificial Intelligence**.
+
+I enjoy building scalable backend services and integrating AI into real-world applications.
+
+- **Currently working:** Backend Developer Intern at MechHelp, TBI RCOEM.
+- **Building:** AI-powered edge systems for real-time object detection, semantic video understanding and on-device inference.
+- **Tech stack:** Java, Python, Spring Boot, FastAPI, PostgreSQL, Redis and Docker.
+- **Exploring:** Generative AI, RAG, LangChain, LlamaIndex, vector databases and distributed systems.
+- **Problem solving:** 250+ LeetCode problems solved.
+- **Education:** B.Tech in Electronics and Computer Science, Ramdeobaba University | Class of 2028.
+
+I enjoy working at the intersection of backend engineering and AI, turning complex problems into practical software solutions.
 
 ## 🚀 Things I've built
 
@@ -64,6 +72,7 @@ flowchart LR
 **Languages**
 
 <img height="60" src="https://skillicons.dev/icons?i=java,python,js,ts" alt="Java, Python, JavaScript, TypeScript" />
+<img height="30" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
 
 **Backend and web**
 
@@ -71,15 +80,15 @@ flowchart LR
 
 **Data and cloud**
 
-<img height="60" src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,aws" alt="PostgreSQL, MongoDB, SQLite, AWS" />
+<img height="60" src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,aws" alt="PostgreSQL, MongoDB, Redis, SQLite, AWS" />
 
 **Tools**
 
 <img height="60" src="https://skillicons.dev/icons?i=docker,githubactions,git,maven,postman" alt="Docker, GitHub Actions, Git, Maven, Postman" />
 
-**AI**
+**AI, GenAI & Computer Vision**
 
-`CLIP` image search · `YOLOX` object detection · `Whisper` speech to text · `ONNX Runtime`
+`LangChain` · `LlamaIndex` · `RAG` · `Vector Databases` · `CLIP` · `YOLOX` · `Whisper` · `ONNX Runtime`
 
 ## 🏆 Milestones
 
@@ -95,5 +104,10 @@ flowchart LR
     </picture>
   </a>
 </p>
-
-<p align="center">Building something with a hard backend problem in it? <a href="https://www.linkedin.com/in/yugal-sonparate">Say hi on LinkedIn.</a></p>
+<p align="center">
+  Open to internships, collaborations and opportunities in
+  Backend Engineering and AI.
+  <a href="https://www.linkedin.com/in/yugal-sonparate">
+    Let's connect.
+  </a>
+</p>
