@@ -63,19 +63,23 @@ flowchart LR
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-E76F00?logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-025E8C)
+<img height="60" src="https://skillicons.dev/icons?i=java,python,js,ts" alt="Java, Python, JavaScript, TypeScript" />
 
 **Backend and web**
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?logo=express&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
+<img height="60" src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,express,react,tailwind" alt="Spring Boot, FastAPI, Node.js, Express, React, Tailwind CSS" />
 
 **Data and cloud**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+<img height="60" src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,aws" alt="PostgreSQL, MongoDB, SQLite, AWS" />
+
+**Tools**
+
+<img height="60" src="https://skillicons.dev/icons?i=docker,githubactions,git,maven,postman" alt="Docker, GitHub Actions, Git, Maven, Postman" />
 
 **AI**
 
-![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?logo=onnx&logoColor=white) ![CLIP](https://img.shields.io/badge/CLIP-image%20search-444444) ![YOLOX](https://img.shields.io/badge/YOLOX-object%20detection-444444) ![Whisper](https://img.shields.io/badge/Whisper-speech%20to%20text-444444)
+`CLIP` image search · `YOLOX` object detection · `Whisper` speech to text · `ONNX Runtime`
 
 ## 🏆 Milestones
 
